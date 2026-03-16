@@ -1,0 +1,84 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f3ff;
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.header {
+  background: linear-gradient(160deg, #6d28d9, #7c3aed);
+  padding: 28px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.brand {
+  color: rgba(255,255,255,0.7);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  align-self: flex-start;
+}
+
+.header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.3);
+  margin-top: 6px;
+}
+
+.header h2 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.role {
+  color: #ddd6fe;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.dept {
+  color: rgba(255,255,255,0.45);
+  font-size: 11px;
+}
+
+.fields {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f5f3ff;
+}
+
+.field:last-child { border-bottom: none; padding-bottom: 0; }
+
+.field span { color: #94a3b8; }
+.field strong { color: #1e293b; font-weight: 600; }

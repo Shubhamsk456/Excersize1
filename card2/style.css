@@ -1,0 +1,95 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d0d0d7;
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  width: 300px;
+  background: #1b1b1b;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+  border: 1px solid #ffffff0f;
+}
+
+.top {
+  background: #ccccd4;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0eded0a;
+}
+
+.brand {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #818cf8;
+  background: #818cf810;
+  border: 1px solid #818cf830;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.profile {
+  padding: 24px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #ffffff0a;
+}
+
+.profile img {
+  width: 76px;
+  height: 76px;
+  border-radius: 30%;
+  object-fit: cover;
+  border: 2px solid #818cf8;
+}
+
+.profile h2 {
+  color: #e2e8f0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.role {
+  color: #818cf8;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.fields {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ffffff08;
+}
+
+.field:last-child { border-bottom: none; padding-bottom: 0; }
+
+.field span { color: #64748b; }
+.field strong { color: #cbd5e1; font-weight: 500; }
